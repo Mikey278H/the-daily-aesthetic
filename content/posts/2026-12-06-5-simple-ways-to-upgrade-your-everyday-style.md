@@ -2,6 +2,7 @@
 title: 5 Simple Ways to Upgrade Your Everyday Style
 date: 2026-12-06T14:09:00.000+05:30
 category: Style
+thumbnail: /uploads/screenshot_6-12-2026_192318_chatgpt.com.jpeg
 description: Simple and practical tips to improve your everyday style.
 ---
 # 5 Simple Ways to Upgrade Your Everyday Style
