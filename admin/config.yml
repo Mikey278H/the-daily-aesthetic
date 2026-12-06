@@ -2,7 +2,7 @@ backend:
   name: github
   repo: Mikey278H/the-daily-aesthetic
   branch: main
-
+publish_mode: editorial_workflow
 media_folder: "static/uploads"
 public_folder: "/uploads"
 
