@@ -77,20 +77,13 @@
 
   <footer class="site-footer"><a class="brand" href="#"><span class="brand-mark">g.</span><span>THE DAILY <i>EDIT</i></span></a><p>Personal style. Everyday confidence. A little inspiration.</p><div class="footer-links"><a href="#latest">Stories</a><a href="#categories">Categories</a><a href="privacy.html">Privacy</a><a href="disclosure.html">Affiliate disclosure</a><a href="mailto:hello@example.com">Contact</a></div><small>© <span id="year"></span> The Daily Aesthetic. All rights reserved.</small></footer>
 
-  <dialog id="adminDialog" class="admin-dialog">
-    <form method="dialog" class="dialog-top"><div><p class="eyebrow">SITE EDITOR</p><h2>Manage stories</h2></div><button class="icon-btn" aria-label="Close">×</button></form>
-    <p class="admin-warning">This is a local demo editor. Changes are saved only in this browser and are not published online. A secure, hosted CMS will be connected before launch.</p>
-    <form id="articleForm" class="admin-form">
-      <label>Article title<input id="postTitle" required maxlength="90" placeholder="A useful, clear headline"></label>
-      <label>Category<select id="postCategory"><option>Style</option><option>Grooming</option><option>Lifestyle</option></select></label>
-      <label>Short description<textarea id="postExcerpt" required maxlength="180" rows="3" placeholder="What will readers learn?"></textarea></label>
-      <label>Reading time<input id="postRead" value="4 min read" maxlength="20"></label>
-      <button class="button button-dark" type="submit">Add story locally ↗</button>
-    </form>
-    <div id="adminPosts" class="admin-posts"></div>
-  </dialog>
-
-  <button class="admin-fab" id="adminOpen" title="Open demo editor">✎ <span>Editor</span></button>
-  <script src="app.js"></script>
+<dialog id="articleDialog" class="article-dialog">
+  <form method="dialog" class="article-dialog-top">
+    <span class="eyebrow">THE DAILY AESTHETIC</span>
+    <button class="icon-btn" aria-label="Close article">×</button>
+  </form>
+  <div id="articleContent" class="article-content"></div>
+</dialog>
+<script src="app.js"></script>
 </body>
 </html>
